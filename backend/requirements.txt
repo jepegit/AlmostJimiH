@@ -1,0 +1,38 @@
+# AlmostJimiH Backend Requirements
+# Core web framework and WebSocket support
+flask==2.3.3
+flask-socketio==5.3.6
+python-socketio==5.8.0
+python-engineio==4.7.1
+
+# Audio processing and analysis
+librosa==0.10.1
+sounddevice==0.4.6
+numpy==1.24.3
+scipy==1.11.3
+
+# Music theory and analysis
+music21==9.1.0
+
+# Additional utilities
+matplotlib==3.7.2  # For spectrogram generation if needed
+scikit-learn==1.3.0  # For advanced ML features (optional)
+
+# Development and logging
+logging
+threading  # Built-in Python module
+queue     # Built-in Python module
+time      # Built-in Python module
+json      # Built-in Python module
+
+# Optional: For enhanced audio device detection
+pyaudio==0.2.11  # Alternative to sounddevice (platform dependent)
+
+# Optional: For advanced signal processing
+pydub==0.25.1     # Audio format conversions
+essentia==2.1b6.dev858  # Advanced audio analysis (optional, for power users)
+
+# Note: Some packages may require system dependencies
+# Ubuntu/Debian: sudo apt-get install portaudio19-dev python3-dev
+# macOS: brew install portaudio
+# Windows: Most packages have pre-built wheels
